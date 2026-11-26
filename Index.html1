@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aung Min Htay Furniture</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#071629;color:#fff;font-family:Arial,sans-serif;line-height:1.7}
+:root{--gold:#f5bd38;--blue:#0755b8;--dark:#071629}
+header{position:sticky;top:0;z-index:10;background:#06152af2;border-bottom:1px solid #b98722;padding:10px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--gold);font-weight:bold;font-size:18px}
+.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:13px}
+nav a:hover{color:var(--gold)}
+section{padding:65px 7%;scroll-margin-top:75px}
+.hero{min-height:560px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(#06152ac9,#06152ae8),radial-gradient(circle at top,#1679d4,#071629 65%)}
+.hero img{width:190px;height:190px;object-fit:contain;border-radius:50%;border:4px solid var(--gold);box-shadow:0 0 25px #f5bd3866}
+.hero h1{font-size:clamp(30px,7vw,58px);color:var(--gold);margin-top:18px;text-shadow:0 3px 15px #000}
+.hero p{margin:12px 0 22px;color:#e9f2ff}
+.btn{display:inline-block;padding:12px 23px;background:linear-gradient(135deg,#ffe18a,#d99a17);color:#08172a;text-decoration:none;border-radius:28px;font-weight:bold;margin:5px}
+.title{text-align:center;margin-bottom:30px}
+.title h2{color:var(--gold);font-size:30px}
+.title p{color:#b9cbe0}
+.about{text-align:center;max-width:850px;margin:auto}
+.about p{line-height:2}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;max-width:1000px;margin:auto}
+.product{background:#102844;border:1px solid #916c27;border-radius:14px;padding:22px;text-align:center}
+.product .symbol{font-size:42px}
+.product h3{color:var(--gold);margin:8px 0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.gallery .placeholder{min-height:130px;background:linear-gradient(135deg,#164b83,#10233d);border:1px dashed #d8a42f;border-radius:12px;display:grid;place-items:center;color:#f5d27a;text-align:center;padding:12px}
+.contact{text-align:center;line-height:2}
+.contact h3{color:var(--gold);margin-top:15px}
+footer{text-align:center;padding:24px;background:#030d19;color:#aabbd0;font-size:13px}
+@media(max-width:600px){
+header{align-items:flex-start;flex-direction:column}
+nav{gap:12px}
+.hero{min-height:480px}
+section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">
+<img id="logoImage" src="data:image/jpeg;base64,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" alt="Aung Min Htay Furniture Logo">
+<span>AUNG MIN HTAY FURNITURE</span>
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<img id="heroLogo" src="#logo-image" alt="Aung Min Htay Furniture Logo">
+<h1>Aung Min Htay Furniture</h1>
+<p>Better Home · Better Life<br>သင့်အိမ်အတွက် လှပပြီး အသုံးဝင်သော ပရိဘောဂများ</p>
+<a class="btn" href="#contact">ဆက်သွယ်ရန်</a>
+</section>
+
+<section id="about" class="about">
+<div class="title">
+<h2>About Us</h2>
+<p>ကျွန်ုပ်တို့အကြောင်း</p>
+</div>
+<p>Aung Min Htay Furniture မှ ကြိုဆိုပါတယ်။ သင့်အိမ်နှင့်ကိုက်ညီမည့် ပရိဘောဂများကို ရွေးချယ်ကြည့်ရှုနိုင်ပါသည်။ ပစ္စည်းအမျိုးအစား၊ ဈေးနှုန်းနှင့် အသေးစိတ်အချက်အလက်များကို သိရှိလိုပါက ဖုန်းဖြင့် တိုက်ရိုက်ဆက်သွယ်မေးမြန်းနိုင်ပါသည်။</p>
+</section>
+
+<section id="contact" class="contact">
+<div class="title">
+<h2>Contact Us</h2>
+<p>လိုအပ်သည်များကိုဆက်သွယ်စုံစမ်းလိုက်ပါ</p>
+</div>
+<h3>Phone Number/Viber</h3>
+<p>09661002397</p>
+<a class="btn" href="tel:09661002397">ဖုန်းခေါ်ရန်</a>
+<h3>Address</h3>
+<p>ရာမည လမ်းမကြီး (၅) လမ်း လမ်းသွယ် (၂)လမ်း Ayarwaddy (Pathein)</p>
+</section>
+
+<footer>
+© 2026 Aung Min Htay Furniture. All Rights Reserved.<br>
+Better Home · Better Life
+</footer>
+
+<script>
+document.getElementById("heroLogo").src =
+document.getElementById("logoImage").src;
+</script>
+</body>
+</html>
